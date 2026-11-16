@@ -6,7 +6,6 @@ public sealed record ValidationResult(bool Valid, string? Alg, JsonElement? Clai
 
 /// <summary>
 /// Minimal hand-rolled JWT (JWS compact serialization): base64url(header).base64url(payload).base64url(signature).
-/// Microsoft.IdentityModel does not support ML-DSA yet, so we build the token by hand.
 /// Fine for experiments; in production use a vetted library once it supports PQC.
 /// </summary>
 public static class Jwt
